@@ -3,9 +3,10 @@ const app = express();
 
 app.use(express.json());
 
-// Practice 9: GET request
+// Practice 12: Environment variable 
+const greeting = process.env.GREETING || 'Hello from your first Express API'; 
 app.get('/api/message', (req, res) => {
-    res.json({ message: 'Hello from your first Express API!' });
+    res.json({ message: greeting });
 });
 
 // Practice 10: POST request
